@@ -1,23 +1,23 @@
 {
   "robots": {
     "https://kmwu.kr": {
-      "checked_at": 1796078007.8386421,
-      "last_request": 1796125775.993785,
+      "checked_at": 1796208701.77013,
+      "last_request": 1796208880.555924,
       "text": "User-agent: *\r\nAllow:/\r\nDisallow: /adm/\r\nCrawl-delay:180"
     },
     "https://leftall.com": {
       "checked_at": 1796125778.6263585,
-      "last_request": 1796125779.6751873,
+      "last_request": 1796208881.7582529,
       "text": "User-agent: *\nAllow: /\n"
     },
     "https://www.climatejusticealliance.kr": {
-      "checked_at": 1796078190.2089267,
-      "last_request": 1796125780.9567282,
+      "checked_at": 1796208883.8936768,
+      "last_request": 1796208884.787811,
       "text": "User-agent: *\nAllow: /\nDisallow: /_private/\n\nSitemap: https://www.climatejusticealliance.kr/sitemap.xml"
     },
     "https://www.kptu.net": {
-      "checked_at": 1796078007.0914795,
-      "last_request": 1796078006.3467104,
+      "checked_at": 1796208700.555585,
+      "last_request": 1796208699.8042514,
       "text": "User-agent: *\r\nDisallow: /\r\nUser-agent: Yeti\r\nDisallow: /adm\r\nDisallow: /member"
     }
   },
@@ -586,8 +586,8 @@
           "url": "https://www.climatejusticealliance.kr/3608542c-4cda-80e4-a595-c229f69efcfa"
         }
       ],
-      "last_attempt": "2026-12-01T11:49:35+00:00",
-      "last_success": "2026-12-01T11:49:35+00:00",
+      "last_attempt": "2026-12-02T10:51:39+00:00",
+      "last_success": "2026-12-02T10:51:39+00:00",
       "message": "정상 수집",
       "new_count": 0,
       "status": "ok"
@@ -595,6 +595,16 @@
     "kmwu": {
       "fetched_count": 13,
       "items": [
+        {
+          "category": "보도자료·성명",
+          "date_basis": "published_day",
+          "first_seen": "2026-12-02T10:51:39+00:00",
+          "id": "220942",
+          "published": "2026-12-02T00:00:00+09:00",
+          "summary": "",
+          "title": "[성명] 노동자는 총수의 소유물이 아니다! 이해욱 회장 갑질과 DL그룹 반노동 경영을 강력히 규탄한다!",
+          "url": "https://kmwu.kr/bbs/board.php?bo_table=ce_B12&wr_id=220942"
+        },
         {
           "category": "보도자료·성명",
           "date_basis": "published_day",
@@ -1936,15 +1946,15 @@
           "url": "https://kmwu.kr/bbs/board.php?bo_table=ce_B12&wr_id=220808"
         }
       ],
-      "last_attempt": "2026-12-01T11:49:35+00:00",
-      "last_success": "2026-12-01T11:49:35+00:00",
+      "last_attempt": "2026-12-02T10:51:39+00:00",
+      "last_success": "2026-12-02T10:51:39+00:00",
       "message": "정상 수집",
-      "new_count": 3,
+      "new_count": 1,
       "status": "ok"
     },
     "kptu": {
       "items": [],
-      "last_attempt": "2026-12-01T11:49:35+00:00",
+      "last_attempt": "2026-12-02T10:51:39+00:00",
       "message": "robots.txt가 UnionRSS의 자동 수집을 허용하지 않습니다.",
       "new_count": 0,
       "status": "blocked"
@@ -2193,10 +2203,10 @@
           "url": "https://leftall.com/newsletter/71"
         }
       ],
-      "last_attempt": "2026-12-01T11:49:35+00:00",
-      "last_success": "2026-12-01T11:49:35+00:00",
+      "last_attempt": "2026-12-02T10:51:39+00:00",
+      "last_success": "2026-12-02T10:51:39+00:00",
       "message": "정상 수집",
-      "new_count": 1,
+      "new_count": 0,
       "status": "ok"
     }
   },
